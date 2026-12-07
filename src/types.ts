@@ -1,0 +1,6 @@
+export type Question={id:string;type:'mcq'|'fill_blank'|'short_answer';prompt:string;options?:string[];correctAnswer:string;acceptedAnswers?:string[];explanation:string};
+export type Lesson={id:string;topicId:string;dayNumber:number;title:string;explanation:string;example:string;questions:Question[];completedAt?:string};
+export type Topic={id:string;title:string;level:'beginner'|'intermediate'|'advanced';goal:string;createdAt:string;archived:boolean;lessons:Lesson[]};
+export type Card={id:string;source:'lesson'|'mistake';topicId?:string;tags:string[];front:string;back:string;explanation?:string;mistakeType?:'careless'|'concept_gap'|'misread'|'forgot_rule'|'syntax'|'other';myWrongAnswer?:string;whyIWentWrong?:string;ease:number;intervalDays:number;repetitions:number;dueDate:string;lapses:number;correctStreak:number;status:'active'|'improving'|'retired';createdAt:string};
+export type Attempt={id:string;cardId:string;timestamp:string;wasCorrect:boolean;timeTakenMs:number;userAnswer?:string};
+export type AppData={topics:Topic[];cards:Card[];attempts:Attempt[];settings:{theme:'light'|'dark'|'system';dailyGoalMinutes:number;newCardsPerDay:number;retireAfterStreak:number};logs:{date:string;minutesSpent:number;cardsReviewed:number;lessonsCompleted:number}[];backupAt?:string};

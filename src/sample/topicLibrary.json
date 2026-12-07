@@ -1,0 +1,93 @@
+[
+  {
+    "title": "Python basics",
+    "level": "beginner",
+    "goal": "Build a confident foundation in Python",
+    "lessons": [
+      {"title":"Values and variables","explanation":"A variable gives a name to a value. Python infers a value's type when you assign it. Use names that describe what the value means.","example":"name = \"Ada\"\nlessons_done = 1\nprint(name)","questions":[{"prompt":"Which line assigns the number 3 to count?","options":["count = 3","3 = count","count == 3"],"correctAnswer":"count = 3","explanation":"A single equals sign assigns a value to a variable."}]},
+      {"title":"Strings and numbers","explanation":"Strings hold text. Integers hold whole numbers and floats hold decimal numbers. Convert a value when an operation requires a different type.","example":"score = 8\nmessage = f\"Score: {score}\"","questions":[{"prompt":"Which value is a string?","options":["\"hello\"","42","True"],"correctAnswer":"\"hello\"","explanation":"Quotation marks make hello a string."}]},
+      {"title":"Make a decision","explanation":"An if statement runs a block only when its condition is true. Indentation marks which lines belong to the block.","example":"if score >= 5:\n    print(\"Nice work\")","questions":[{"prompt":"What keyword begins a conditional in Python?","options":["if","when","check"],"correctAnswer":"if","explanation":"Python uses if to start a conditional branch."}]}
+    ]
+  },
+  {
+    "title": "Spanish for beginners",
+    "level": "beginner",
+    "goal": "Use common greetings and simple present-tense phrases",
+    "lessons": [
+      {"title":"Greetings and polite phrases","explanation":"Hola means hello. Buenos días is a morning greeting. Por favor and gracias mean please and thank you.","example":"Hola, buenos días.\nUn café, por favor.\nGracias.","questions":[{"prompt":"How do you say thank you in Spanish?","options":["Gracias","Por favor","Adiós"],"correctAnswer":"Gracias","explanation":"Gracias means thank you."}]},
+      {"title":"Ser and estar","explanation":"Both verbs can translate as to be. Ser commonly describes identity or a lasting characteristic. Estar commonly describes a state or location.","example":"Soy estudiante.\nEstoy en casa.","questions":[{"prompt":"Which verb fits a temporary location: ser or estar?","options":["estar","ser","tener"],"correctAnswer":"estar","explanation":"Estar is commonly used for location and temporary states."}]}
+    ]
+  },
+  {
+    "title": "Algebra foundations",
+    "level": "beginner",
+    "goal": "Solve simple equations and understand equivalent expressions",
+    "lessons": [
+      {"title":"Keep equations balanced","explanation":"An equation stays equivalent when you do the same operation to both sides. To isolate a variable, undo the operations around it.","example":"x + 4 = 9\nx = 9 - 4\nx = 5","questions":[{"prompt":"If x + 6 = 10, what is x?","options":["4","16","6"],"correctAnswer":"4","explanation":"Subtract 6 from both sides, so x = 4."}]},
+      {"title":"Use the distributive property","explanation":"Multiplying a number by a sum means multiplying it by each term inside the parentheses, then adding the results.","example":"3(x + 2) = 3x + 6","questions":[{"prompt":"What is 2(x + 5) expanded?","options":["2x + 10","2x + 5","x + 10"],"correctAnswer":"2x + 10","explanation":"Multiply both x and 5 by 2."}]}
+    ]
+  },
+  {
+    "title": "Climate science basics",
+    "level": "beginner",
+    "goal": "Explain climate, weather and the greenhouse effect",
+    "lessons": [
+      {"title":"Weather and climate","explanation":"Weather describes short-term atmospheric conditions. Climate describes patterns and averages measured over long periods, typically decades.","example":"A rainy afternoon is weather. A region's typical rainfall across many years is part of its climate.","questions":[{"prompt":"Which describes conditions over many decades?","options":["Climate","Weather","A forecast"],"correctAnswer":"Climate","explanation":"Climate summarizes long-term patterns rather than one day's conditions."}]},
+      {"title":"The greenhouse effect","explanation":"Earth's surface absorbs sunlight and emits infrared energy. Greenhouse gases absorb and re-emit some of that energy, warming the lower atmosphere.","example":"Sunlight reaches the surface → the surface emits infrared energy → greenhouse gases absorb and re-emit some energy.","questions":[{"prompt":"What do greenhouse gases absorb and re-emit in this process?","options":["Infrared energy","Sound waves","Ocean salt"],"correctAnswer":"Infrared energy","explanation":"Greenhouse gases interact with infrared energy emitted by Earth's surface."}]}
+    ]
+  },
+  {
+    "title": "Data literacy",
+    "level": "beginner",
+    "goal": "Read simple summaries and notice common data pitfalls",
+    "lessons": [
+      {"title":"Mean and median","explanation":"The mean is the sum divided by the number of values. The median is the middle value after sorting. A very large outlier can pull the mean more than the median.","example":"Values: 2, 3, 4, 5, 30\nMean: 8.8\nMedian: 4","questions":[{"prompt":"Which summary is less affected by a single extreme value?","options":["Median","Mean","Maximum"],"correctAnswer":"Median","explanation":"The median depends on the middle position, so one extreme value has less influence."}]},
+      {"title":"Watch for selection bias","explanation":"A sample should represent the group you want to understand. If people are selected in a way related to the result, the sample can give a misleading picture.","example":"A poll about a school lunch sent only to students who buy lunch misses other students' views.","questions":[{"prompt":"What is selection bias?","options":["A sample that systematically leaves out or overrepresents groups","A chart with too many colors","A calculation using a median"],"correctAnswer":"A sample that systematically leaves out or overrepresents groups","explanation":"Selection bias happens when the way a sample is chosen distorts representation."}]}
+    ]
+  },
+  {
+    "title": "Public speaking",
+    "level": "beginner",
+    "goal": "Plan a clear short talk and practice it with confidence",
+    "lessons": [
+      {"title":"Give the talk one main point","explanation":"A short talk is easier to follow when it answers one question for one audience. State the main point early, then support it with a small number of useful details.","example":"Question: Why should we save water?\nMain point: Small daily changes reduce avoidable water use.","questions":[{"prompt":"What should guide the details in a short talk?","options":["One clear main point","As many facts as possible","A surprise ending"],"correctAnswer":"One clear main point","explanation":"A central idea helps the audience connect each supporting detail."}]},
+      {"title":"Practice for clarity","explanation":"A recording can reveal rushed pacing, unclear transitions and phrases that are hard to hear. Practice aloud, then revise one issue at a time.","example":"Record a one-minute explanation. Listen once for pace and once for unclear wording.","questions":[{"prompt":"What is a useful first focus when reviewing a recording?","options":["One specific issue such as pace","Changing every sentence at once","Memorizing the recording"],"correctAnswer":"One specific issue such as pace","explanation":"A focused review makes practice actionable."}]}
+    ]
+  },
+  {
+    "title": "Personal finance basics",
+    "level": "beginner",
+    "goal": "Understand a simple budget and how compound interest works",
+    "lessons": [
+      {"title":"Build a basic budget","explanation":"A budget compares money coming in with money going out over a chosen period. Tracking fixed and flexible costs helps you see where choices are possible.","example":"Monthly take-home pay − planned expenses = amount left for saving or other goals.","questions":[{"prompt":"What does a simple budget compare?","options":["Income and expenses","Two bank passwords","Only savings goals"],"correctAnswer":"Income and expenses","explanation":"A budget records money received and money spent across a period."}]},
+      {"title":"Understand compound interest","explanation":"Compound interest adds earned interest to the balance. Later interest can then be calculated on both the original amount and earlier interest.","example":"Start: 100 units\nAfter interest is added, the next calculation uses the new balance.","questions":[{"prompt":"What can earn interest in a compound-interest calculation?","options":["The original amount and previously added interest","Only the first deposit forever","The account name"],"correctAnswer":"The original amount and previously added interest","explanation":"Compounding includes previously earned interest in the next balance."}]}
+    ]
+  },
+  {
+    "title": "Human body basics",
+    "level": "beginner",
+    "goal": "Describe how the heart and lungs support circulation",
+    "lessons": [
+      {"title":"The heart moves blood","explanation":"The heart is a muscular pump. It sends blood to the lungs to exchange gases and pumps oxygen-rich blood around the body.","example":"Right side → lungs\nLeft side → body","questions":[{"prompt":"Where does blood go to pick up oxygen?","options":["The lungs","The stomach","The skin"],"correctAnswer":"The lungs","explanation":"Blood exchanges gases with air in the lungs."}]},
+      {"title":"Gas exchange in the lungs","explanation":"Tiny air sacs called alveoli have thin walls and are surrounded by capillaries. Oxygen moves into the blood while carbon dioxide moves from blood into the air sacs.","example":"Air in alveoli ↔ gas exchange ↔ blood in capillaries","questions":[{"prompt":"Where does gas exchange occur in the lungs?","options":["Alveoli","Tendons","The esophagus"],"correctAnswer":"Alveoli","explanation":"Alveoli provide the thin surfaces where oxygen and carbon dioxide are exchanged."}]}
+    ]
+  },
+  {
+    "title": "Renaissance history",
+    "level": "beginner",
+    "goal": "Recognize key ideas and developments of the European Renaissance",
+    "lessons": [
+      {"title":"Humanism and classical learning","explanation":"Renaissance humanists studied Greek and Roman writing, history and philosophy. Their work placed strong attention on human learning and civic life.","example":"A scholar compares ancient texts, studies language and applies ideas to contemporary public life.","questions":[{"prompt":"Which earlier cultures' texts did Renaissance humanists study?","options":["Greek and Roman","Maya and Inca","Mongol and Viking"],"correctAnswer":"Greek and Roman","explanation":"Classical Greek and Roman works were central to Renaissance humanist study."}]},
+      {"title":"Printing spreads ideas","explanation":"Movable-type printing in fifteenth-century Europe made books easier to reproduce than copying each by hand. Printed works helped ideas travel to more readers.","example":"A text printed in several copies can reach readers in multiple towns.","questions":[{"prompt":"What did movable-type printing make easier?","options":["Reproducing books","Sailing across oceans","Painting frescoes"],"correctAnswer":"Reproducing books","explanation":"Printing allowed texts to be reproduced in multiple copies more efficiently."}]}
+    ]
+  },
+  {
+    "title": "Japanese hiragana",
+    "level": "beginner",
+    "goal": "Recognize core hiragana sounds and a voiced consonant pair",
+    "lessons": [
+      {"title":"The five vowel characters","explanation":"Hiragana represents morae, or rhythmic sound units. The basic vowel characters are あ (a), い (i), う (u), え (e) and お (o).","example":"あ い う え お\na  i  u  e  o","questions":[{"prompt":"Which hiragana represents the sound 'o'?","options":["お","あ","い"],"correctAnswer":"お","explanation":"お represents the vowel sound o."}]},
+      {"title":"Dakuten changes a sound","explanation":"Two small marks called dakuten can voice certain consonants. For example, か (ka) becomes が (ga).","example":"か ka → が ga","questions":[{"prompt":"What sound does が represent?","options":["ga","ka","sa"],"correctAnswer":"ga","explanation":"Dakuten voices the k sound in か, changing ka to ga."}]}
+    ]
+  }
+]

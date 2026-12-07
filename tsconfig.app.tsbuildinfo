@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/config.ts","./src/main.tsx","./src/types.ts","./src/ai/schemas.ts","./src/db/storage.ts","./src/engine/queue.ts","./src/engine/sm2.ts","./src/engine/__tests__/sm2.test.ts","./src/store/useapp.ts"],"version":"5.6.3"}

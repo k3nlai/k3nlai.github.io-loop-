@@ -1,0 +1,2 @@
+import { defineConfig } from 'vite'; import { env } from 'node:process'; import react from '@vitejs/plugin-react'; import { VitePWA } from 'vite-plugin-pwa';
+export default defineConfig({ base: env.VITE_BASE_PATH || '/loop/', plugins:[react(),VitePWA({registerType:'autoUpdate',manifest:{name:'Loop — daily learning',short_name:'Loop',description:'Learn anything in 10 minutes a day.',theme_color:'#f4f6f1',background_color:'#f4f6f1',display:'standalone',start_url:'./',scope:'./',icons:[{src:'icon.svg',sizes:'any',type:'image/svg+xml',purpose:'any maskable'}]}})] });

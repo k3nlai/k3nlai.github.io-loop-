@@ -1,0 +1,5 @@
+import {z} from 'zod';
+export const questionSchema=z.object({prompt:z.string().min(1),options:z.array(z.string()).optional(),correctAnswer:z.string().min(1),explanation:z.string().default('')});
+export const lessonSchema=z.object({title:z.string().min(1),explanation:z.string().min(1),example:z.string().default(''),questions:z.array(questionSchema).min(1)});
+export const planSchema=z.object({title:z.string().min(1),level:z.enum(['beginner','intermediate','advanced']),goal:z.string().min(1),lessons:z.array(lessonSchema).min(1)});
+export function buildPrompt(topic:string,level:string,goal:string,days:number){return `Create a ${days}-day daily micro-learning plan about: ${topic}. Learner level: ${level}. Goal: ${goal}. Return ONLY valid JSON with this shape: {"title":"...","level":"beginner|intermediate|advanced","goal":"...","lessons":[{"title":"...","explanation":"...","example":"...","questions":[{"prompt":"...","options":["..."],"correctAnswer":"...","explanation":"..."}]}]}. Give each day 3 short quiz questions, exactly one correct answer when options are used. No markdown fences.`}

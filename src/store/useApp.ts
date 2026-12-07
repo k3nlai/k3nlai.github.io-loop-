@@ -1,0 +1,4 @@
+import {create} from 'zustand';import type {AppData,Card,Topic,Attempt} from '../types';import {loadData,saveData} from '../db/storage';
+const initial:AppData={topics:[],cards:[],attempts:[],settings:{theme:'system',dailyGoalMinutes:10,newCardsPerDay:10,retireAfterStreak:4},logs:[]};
+type Store=AppData&{ready:boolean;hydrate:()=>Promise<void>;setData:(d:AppData)=>void;addTopic:(t:Topic)=>void;update:(fn:(d:AppData)=>AppData)=>void;addCard:(c:Card)=>void;addAttempt:(a:Attempt)=>void};
+export const useApp=create<Store>((set,get)=>({ ...initial,ready:false,hydrate:async()=>{const d=await loadData();set({...d,ready:true})},setData:d=>{set({...d});void saveData(d)},update:fn=>{const d=fn(get());set({...d});void saveData(d)},addTopic:t=>get().update(d=>({...d,topics:[...d.topics,t]})),addCard:c=>get().update(d=>({...d,cards:[c,...d.cards]})),addAttempt:a=>get().update(d=>({...d,attempts:[a,...d.attempts]}))}));
